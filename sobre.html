@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container py-4">
+        <h1 class="text-center my-4">Sobre o Trabalho</h1>
+
+        <div class="row mx-5">
+            <div class="card">
+                <div class="card-body">
+                    <div class="text-justify">
+                        <h5>O Trabalho foi feito pelo aluno Noah, e funciona da seguinte maneira:</h5>
+                        <p>A página inicial é a página de login, que funciona colocando um email e uma senha que será direcionada para o arquivo js ligado a página, que fará o teste de identidade. Caso a senha digitada esteja errada, ele enviará um alerta avisando o usuário sobre e, caso esteja correta, o usuário sera direcionado automaticamente para a página de menu.<br>
+                        A página do menu conta com três cards no topo da tela que informam o total das saídas, seguido por um que informa o custo total das entradas, as quais são calculadas no arquivo js do próprio menu, utilizando o id único de cada saída/entrada para achar o item no storage (o qual contém as funções de salvar, carregar e deletar os itens) e depois seu valor para fazer a soma. No terceiro card da linha tem o total geral, que é calculado no mesmo arquivo que os anteriores, e utiliza da soma anterior para calcular o total. Como o site é voltado para saber os gastos, foi deixado como positivo as saídas, para assim o valor que mostrar no total é o valor gasto. Logo a baixo há duas listas, uma ao lado da outra, que informam, respectivamente, as últimas três saídas e as últimas três entradas. Ao fim da página estão quatro botões que levam para as outras páginas.<br>
+                        As páginas de cadastrar as saídas e as entradas funcionam de forma similar. Ambas funcionam através de um forms que caso preenchido corretamente envia as informações para seus respectivos arquivos js que utilizam constantes para armazenar os dados enviados. Depois disso, os dados são salvos através da função salvar presente no storage.<br>
+                        Por fim, a página de listagem funciona atrávez de uma lista, que interage com seu arquivo js o qual carrega os dados do storage através da função carregar, listando-os com suas descrições, valores, datas e categorias. Além disso, também possibilita a exclusão de determinados dados, que ocorre pelo botão "excluir", o qual cria um evennto no arquivo listagem.js, que o faz carregar a função de exclusão. Tal ação é feita através do id próprio de cada dado.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        <div class="row">
+            <div class="col-md-4">
+                <a href="menu.html" class="btn btn-secondary w-50 mt-3">Voltar</a>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

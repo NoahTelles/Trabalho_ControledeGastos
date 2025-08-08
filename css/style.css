@@ -1,0 +1,35 @@
+body {
+    background-color :#f8f9fa;
+}
+h1 {
+    font-weight: bold;
+}
+.card {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.btn {
+    border-radius: 8px;
+}
+table th, table td {
+    vertical-align: middle;
+}
+
+table th{
+    background-color: #f1f1f1;
+}
+canvas{
+    max-height: 400px;
+}
+.form-control, .form-select{
+    border-radius: 8px;
+}
+@media (max-width:576px){
+    .btn{
+        margin-bottom: 10px;
+    }
+}
+.navbar {
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
